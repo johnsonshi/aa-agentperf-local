@@ -426,6 +426,7 @@ async def probe_grammar_free_tool_choice(
     base_url: str,
     model: str,
     client_backend: ClientBackend,
+    api_key: SecretStr | None = None,
 ) -> ToolChoice | None:
     """Return "none" when only tool_choice none lets an exact turn with tools run, else None.
 
@@ -441,7 +442,7 @@ async def probe_grammar_free_tool_choice(
     client = streaming_client(
         client_backend,
         base_url=base_url,
-        api_key=None,
+        api_key=api_key,
         timeout_seconds=IGNORE_EOS_PROBE_TIMEOUT_SECONDS,
         max_connections=PROBE_MAX_CONNECTIONS,
     )
