@@ -43,7 +43,7 @@ RECIPES_README = "README.md"
 # source checkout has no copy, so it reads the folder at the repository root.
 _PACKAGED_RECIPES_ROOT = PACKAGE_DATA_ROOT / "recipes"
 BUNDLED_RECIPES_ROOT = _PACKAGED_RECIPES_ROOT if _PACKAGED_RECIPES_ROOT.is_dir() else PACKAGE_ROOT.parent / "recipes"
-BUNDLED_RECIPES_DIGEST = "sha256:61139917ed88f90df75a75f3873787b52d1350be9972d8b40d8f84d5aed53cda"
+BUNDLED_RECIPES_DIGEST = "sha256:86e85e93a2d64dda7bf2e8ba0086a7184ce5c7d1b822e078e504b305a444cffb"
 
 type ToolCallParser = Literal["gemma4", "glm45", "gpt-oss", "lfm2", "qwen3_coder", "qwen3_xml"]
 type ReasoningParser = Literal["gemma4", "gpt-oss", "nemotron_v3", "qwen3"]
